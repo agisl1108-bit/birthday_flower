@@ -1,0 +1,30 @@
+body {background-color: black;}
+#wrap {
+    background-color: #fff;
+    width: 440px; height: 956px; margin: 0 auto;
+    background-image: url(../images/bg1.jpg);
+    background-size: 200% auto;
+    background-position: right center;
+    padding: 100px 0;
+    text-align: center;
+}
+#wrap #top {margin: 0 0 30px;}
+#wrap #top p {font-size: 1.5rem; margin:0 0 14px;} 
+#wrap #top h1 {}
+#wrap #top h1 em {font-weight: 600;}
+#wrap .birth_day {font-style: italic; margin: 0 0 20px; font-weight: 600;}
+#wrap #mid {}
+#wrap #mid .my_flower {line-height: 1.;}
+#wrap #mid .my_flower em {font-weight: 600;}
+#wrap #mid .flower_name {} 
+#wrap #result_share_btn:hover {background-color: brown; border: 1px solid brown;}
+#wrap #result_share_btn {
+    margin: 100px auto 20px;
+    border: 1px solid black;
+    width: 250px; line-height: 40px;
+    border-radius: 10px;
+    background-color: black; color: #fff;
+    font-size: 0.99rem; font-weight: 200;
+
+}
+#wrap .back {display:block; font-size: 0.85rem; text-decoration: underline;}

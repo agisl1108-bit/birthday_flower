@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <title>탄생화 찾기</title>
+    <link rel="shortcut icon" href="../image_video/images/flower_favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/index.js"></script>
+
+</head>
+<body>
+    <div id="wrap">
+        <div id="top">
+            <p>The Flower of My Birth Day</p>
+            <h1>나의 <span>탄생화 찾기</span></h1>
+        </div>
+        <!--  <ol id="mid">
+            <li class="year">year</li>
+            <li class="month">month</li>
+            <li class="day">day</li>
+        </ol>
+        <a href="./result.html" class="my_flower_meet_btn">나의 꽃말 만나기</a> -->
+        <form action="#" method="get" id="birthday_form">
+            <input type="text" name="user_year" placeholder="year" id="user_year" autofocus>
+            <input type="text" name="user_month" placeholder="month" id="user_month">
+            <input type="text" name="user_day" placeholder="day" id="user_day">
+            <button type="button" id="birthday_btn" onclick="window.location.href='./result.html'" >나의 꽃과 꽃말 확인하기</button>
+            <!-- onclick="window.location.href='./result.html' 자바스크립트 맛보기 버튼 누르면 넘어가는 경로 -->
+        </form>
+        <p class="error_msg1 error_msg">태어난 년도를 입력해주세요</p>
+        <p class="error_msg2 error_msg">태어난 달을 입력해주세요</p>
+        <p class="error_msg3 error_msg">태어난 날을 입략해주세요</p>
+        <p class="error_msg4 error_msg">숫자로만 입력해주세요</p>
+    </div>
+</body>
+</html>
